@@ -18,7 +18,7 @@
 # -------------------------------------------------------------
 # This allows to publish bugfixes to the released version
 # through increments of MINOR segment.
-MINOR = 48
+MINOR = 49
 
 # Build metadata. Typically a unix timestamp when the version was landed on the main branch.
 # -------------------------------------------------------------
